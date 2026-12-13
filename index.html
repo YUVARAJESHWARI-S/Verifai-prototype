@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VerifAI – AICTE application scrutiny</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>VerifAI scrutiny desk</h1>
+  <p>Extension of Approval, prototype with synthetic data. Officials make the final decision.</p>
+</header>
+<main>
+  <section>
+    <h2>Application</h2>
+    <div class="row">
+      <label>Institution ID <input id="instId"></label>
+      <label>Application date <input id="appDate" type="date"></label>
+      <button id="sample">Load sample case</button>
+    </div>
+    <div class="scroll"><table>
+      <thead><tr><th>Document</th><th>File</th><th>Institution ID on it</th><th>Certificate no.</th><th>Issued</th><th>Valid until</th><th>File last edited</th></tr></thead>
+      <tbody id="docs"></tbody>
+    </table></div>
+    <button id="run" class="primary">Run checks</button>
+  </section>
+  <section>
+    <h2>Findings <span id="stamp" class="stamp"></span></h2>
+    <p id="summary">Load the sample case or fill the table, then run checks.</p>
+    <ul id="findings"></ul>
+  </section>
+  <section>
+    <h2>Source verification</h2>
+    <ul id="verify"></ul>
+  </section>
+  <section>
+    <h2>Audit trail</h2>
+    <ol id="audit"></ol>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
